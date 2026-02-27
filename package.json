@@ -1,0 +1,29 @@
+{
+  "name": "exercicios-formulariospost",
+  "version": "1.0.0",
+  "description": "Exercicio 1 de realização de formulário HTML processando requisição com o método POST",
+  "keywords": [
+    "NodeJS",
+    "POST",
+    "Express",
+    "HTML"
+  ],
+  "homepage": "https://github.com/Dimitri-Stocker/Exercicios-FormulariosPOST#readme",
+  "bugs": {
+    "url": "https://github.com/Dimitri-Stocker/Exercicios-FormulariosPOST/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dimitri-Stocker/Exercicios-FormulariosPOST.git"
+  },
+  "license": "ISC",
+  "author": "Dimi Stocker",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
